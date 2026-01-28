@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ranjan Kumar | Full Stack Developer Portfolio</title>
+  <meta name="description" content="Full Stack Developer specializing in React, TypeScript, and Node.js. View my projects and get in touch.">
+  <meta name="author" content="John Doe">
+  <meta name="keywords" content="portfolio, web developer, full stack, react, typescript">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="John Doe | Full Stack Developer Portfolio">
+  <meta property="og:description" content="Full Stack Developer specializing in React, TypeScript, and Node.js.">
+  
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__logo gradient-text">&lt;Portfolio /&gt;</a>
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="index.html" class="navbar__link active">Home</a></li>
+        <li><a href="about.html" class="navbar__link">About</a></li>
+        <li><a href="projects.html" class="navbar__link">Projects</a></li>
+        <li><a href="contact.html" class="navbar__link">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn--primary navbar__cta">Get In Touch</a>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Available for opportunities
+        </div>
+        <h1 class="hero__title">
+          Hi, I'm <span class="gradient-text">Ranjan Kumar</span>
+        </h1>
+        <p class="hero__subtitle">&lt; Full Stack Developer /&gt;</p>
+        <p class="hero__description">
+          I craft beautiful, performant web applications with modern technologies.
+        </p>
+        <div class="hero__buttons">
+          <a href="projects.html" class="btn btn--primary btn--lg">View My Work</a>
+          <a href="contact.html" class="btn btn--outline btn--lg">Let's Talk</a>
+        </div>
+        <div class="hero__social">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="hero__social-link" aria-label="GitHub">...</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="hero__social-link" aria-label="LinkedIn">...</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__header">
+        <h2>My <span class="gradient-text">Skills</span></h2>
+        <p>A comprehensive toolkit of technologies and skills I use to build exceptional digital experiences.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="card__icon card__icon--blue">💻</div>
+          <h3 class="card__title">Frontend Development</h3>
+          <p class="card__description">React, Next.js, Tailwind CSS</p>
+        </div>
+        <div class="card">
+          <div class="card__icon card__icon--green">🗄️</div>
+          <h3 class="card__title">Backend Development</h3>
+          <p class="card__description">Node.js, PostgreSQL, MongoDB</p>
+        </div>
+        <div class="card">
+          <div class="card__icon card__icon--orange">🌐</div>
+          <h3 class="card__title">Web Technologies</h3>
+          <p class="card__description">HTML5, CSS3, JavaScript, REST APIs</p>
+        </div>
+        <div class="card">
+          <div class="card__icon card__icon--cyan">📱</div>
+          <h3 class="card__title">Responsive Design</h3>
+          <p class="card__description">Mobile-first, Cross-browser</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 Portfolio. All rights reserved.</p>
+        <p class="footer__copyright">Made with ❤️ using HTML & CSS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('navMenu').classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

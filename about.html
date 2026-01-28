@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | John Doe - Full Stack Developer</title>
+  <meta name="description" content="Learn more about John Doe, a passionate Full Stack Developer with expertise in modern web technologies.">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__logo gradient-text">&lt;Portfolio /&gt;</a>
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="index.html" class="navbar__link">Home</a></li>
+        <li><a href="about.html" class="navbar__link active">About</a></li>
+        <li><a href="projects.html" class="navbar__link">Projects</a></li>
+        <li><a href="contact.html" class="navbar__link">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn--primary navbar__cta">Get In Touch</a>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>About <span class="gradient-text">Me</span></h1>
+      <p>Passionate developer dedicated to creating exceptional digital experiences</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about__image-wrapper">
+          <div class="about__image">👨‍💻</div>
+          <div class="about__decoration"></div>
+        </div>
+        <div class="about__content">
+          <h2>Hello, I'm <span class="gradient-text">Ranjan Kumar</span></h2>
+          <p class="about__text">
+            I'm a Full Stack Developer with over 5 years of experience building web applications.
+            My journey in tech started when I built my first website at 19, and I've been hooked ever since.
+          </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--background-light);">
+    <div class="container">
+      <div class="section__header">
+        <h2>Technical <span class="gradient-text">Skills</span></h2>
+        <p>Technologies and tools I work with to bring ideas to life</p>
+      </div>
+      <div class="skills-grid">
+        <div class="card">
+          <div class="card__icon card__icon--blue">⚛️</div>
+          <h3 class="card__title">Frontend</h3>
+          <p class="card__description">React, Next.js, Tailwind CSS, HTML5, CSS3, JavaScript</p>
+        </div>
+        <div class="card">
+          <div class="card__icon card__icon--green">🔧</div>
+          <h3 class="card__title">Backend</h3>
+          <p class="card__description">Node.js, Express, PostgreSQL, MongoDB</p>
+        </div>
+        <div class="card">
+          <div class="card__icon card__icon--purple">🛠️</div>
+          <h3 class="card__title">Tools & DevOps</h3>
+          <p class="card__description">Git, Vercel, GitHub Actions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo gradient-text">&lt;Portfolio /&gt;</div>
+          <p class="footer__description">
+            Building digital experiences with passion and precision.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer__title">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html" class="footer__link">Home</a></li>
+            <li><a href="about.html" class="footer__link">About</a></li>
+            <li><a href="projects.html" class="footer__link">Projects</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Connect</h4>
+          <div class="footer__social">
+            <a href="https://github.com/RanjanKumar1906" target="_blank" rel="noopener noreferrer" class="footer__social-link">G</a>
+            <a href="https://www.linkedin.com/in/ranjan-kumar-8b9740289/" target="_blank" rel="noopener noreferrer" class="footer__social-link">L</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 Portfolio. All rights reserved.</p>
+        <p class="footer__copyright">Made with ❤️ using HTML & CSS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('navMenu').classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
